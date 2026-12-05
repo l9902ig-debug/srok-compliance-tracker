@@ -39,6 +39,7 @@ HTML, CSS, JavaScript, localStorage. Без сборки, без внешних 
 ## Ссылки
 
 - Код: https://github.com/l9902ig-debug/srok-compliance-tracker
+- Демо: https://l9902ig-debug.github.io/srok-compliance-tracker/
 - Подробный кейс: [case.md](case.md)
 
 ## Цена
